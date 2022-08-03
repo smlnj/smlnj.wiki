@@ -1,0 +1,13 @@
+== Overview
+
+This document describes the format of **binfiles**, which are used to
+store static environment and machine code produced by compilation,
+and the linking conventions.
+
+The *binfile* format was designed by Matthias Blume and was originally
+documented in the source code (`compiler/Execution/binfile/binfile.sml`
+and `runtime/kernel/boot.c`).  It was simplified by removing the
+support for multiple code objects in SML/NJ Version 110.99.
+It has been further modified for 2021.1 to include an initial file
+identifier and more structured version information (including a
+proper version).  The current version of the new format is `20211123`.
