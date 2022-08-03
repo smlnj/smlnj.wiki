@@ -24,6 +24,10 @@ projects.
 These documents are descriptions of various aspects of
 the **SML/NJ** implementation.
 
+* [[Primitve Operators]]
+  -- primitive operators that are exposed by the compiler
+  in the `InlineT` structure.
+
 * [[Integer/Word Conversions Explained|Integer-Word-Conversions-Explained]]
   -- describes the algebra of integer/word conversions used to implement
   the Basis Library `to*`/`from*` operations.
@@ -49,8 +53,15 @@ the **SML/NJ** implementation.
 Random notes related to the implementation.  These usually serve as a place
 to collect information and links related to some future/ongoing project.
 
+* [[Bug Map]]
+  -- a mapping of the smlnj-gforge bug numbers to **GitHub** issue numbers.
+
 ## Archive
 
 These documents are retained for historical purposes, but are no longer
-relevant (either because they have been implemented or abandoned).
+relevant (either because they have been implemented or refer to the
+["legacy"](https://github.com/smlnj/legacy) version).
 
+* [[Calling Conventions]]
+  -- documents the different calling conventions used in the old **MLRISC**
+  backend.
