@@ -30,6 +30,11 @@ the **SML/NJ** implementation.
 * [[Informal Semantics of the CFG IR|Informal-Semantics-of-the-CFG-IR]]
   -- describes the semantics of the CFG intermediate representation
 
+## Notes
+
+Random notes related to the implementation.  These usually serve as a place
+to collect information and links related to some future/ongoing project.
+
 ## Archive
 
 These documents are retained for historical purposes, but are no longer
