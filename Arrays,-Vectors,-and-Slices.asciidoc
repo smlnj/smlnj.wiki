@@ -10,6 +10,8 @@ slice types.  The purpose is to design a new set of primitive operators that
 will allow type-safe access to the representation for purposes of more
 efficient library code.
 
+There is also a [[description of runtime representations|Runtime-Representations]].
+
 == Representation of Sequences
 
 The array and vector types (including strings) are represented by a two-word

@@ -15,6 +15,10 @@ Tentative "TODO" lists for future releases.
 These documents are various ideas about future implementation
 projects.
 
+* [[Arrays, Vectors, and Slices|Arrays,-Vectors,-and-Slices]]
+  -- describes the current representation of array and vector values
+  and proposes some changes to improve performance.
+
 ## Internals
 
 These documents are descriptions of various aspects of
@@ -29,6 +33,9 @@ the **SML/NJ** implementation.
 
 * [[Informal Semantics of the CFG IR|Informal-Semantics-of-the-CFG-IR]]
   -- describes the semantics of the CFG intermediate representation
+
+* [[Runtime Representations]]
+  -- describes the runtime representation of **SML** values.
 
 * [[Binfile Format and Linking|Binfile-Format-and-Linking]]
   -- describes the layout of the *binfiles* that are used to hold the
