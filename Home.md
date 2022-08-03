@@ -16,7 +16,9 @@ projects.
 These documents are descriptions of various aspects of
 the **SML/NJ** implementation.
 
-* [[Integer/Word Conversions Explained|Integer-Word-Conversions-Explained.md]]
+* [[Integer/Word Conversions Explained|Integer-Word-Conversions-Explained]]
+  -- describes the algebra of integer/word conversions used to implement
+  the Basis Library `to*`/`from*` operations.
 
 ## Archive
 
