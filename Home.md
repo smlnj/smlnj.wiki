@@ -30,6 +30,13 @@ the **SML/NJ** implementation.
 * [[Informal Semantics of the CFG IR|Informal-Semantics-of-the-CFG-IR]]
   -- describes the semantics of the CFG intermediate representation
 
+* [[Binfile Format and Linking|Binfile-Format-and-Linking]]
+  -- describes the layout of the *binfiles* that are used to hold the
+  results of compilation.
+
+* [[Literals]]
+  -- describes the bytecode used to generate a literal table.
+
 ## Notes
 
 Random notes related to the implementation.  These usually serve as a place
