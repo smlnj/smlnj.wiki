@@ -24,7 +24,7 @@ projects.
 These documents are descriptions of various aspects of
 the **SML/NJ** implementation.
 
-* [[Primitve Operators]]
+* [[Primitive Operators]]
   -- primitive operators that are exposed by the compiler
   in the `InlineT` structure.
 
