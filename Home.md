@@ -6,6 +6,10 @@ development plans (both long-term and for upcoming releases);
 documentation of the compiler and runtime system internals; and various
 other notes related to the system.
 
+## Release Plans
+
+Tentative "TODO" lists for future releases.
+
 ## Design Notes
 
 These documents are various ideas about future implementation
@@ -20,7 +24,7 @@ the **SML/NJ** implementation.
   -- describes the algebra of integer/word conversions used to implement
   the Basis Library `to*`/`from*` operations.
 
-* [[CPS Primitive Operators|CPS-Primitive-Operators]
+* [[CPS Primitive Operators|CPS-Primitive-Operators]]
   -- describes the semantics of the CPS primitive operations
 
 * [[Informal Semantics of the CFG IR|Informal-Semantics-of-the-CFG-IR]]
