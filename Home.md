@@ -16,7 +16,7 @@ projects.
 These documents are descriptions of various aspects of
 the **SML/NJ** implementation.
 
-* [[Integer/Word Conversions Explained|Integer-Word-Conversions-Explained.md]]
+* [[Integer/Word Conversions Explained|Integer-Word-Conversions-Explained]]
 
 ## Archive
 
