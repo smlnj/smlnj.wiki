@@ -20,6 +20,12 @@ the **SML/NJ** implementation.
   -- describes the algebra of integer/word conversions used to implement
   the Basis Library `to*`/`from*` operations.
 
+* [[CPS Primitive Operators|CPS-Primitive-Operators]
+  -- describes the semantics of the CPS primitive operations
+
+* [[Informal Semantics of the CFG IR|Informal-Semantics-of-the-CFG-IR]]
+  -- describes the semantics of the CFG intermediate representation
+
 ## Archive
 
 These documents are retained for historical purposes, but are no longer
