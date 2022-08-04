@@ -19,6 +19,10 @@ projects.
   -- describes the current representation of array and vector values
   and proposes some changes to improve performance.
 
+* [[New Primitives for Sequences]]
+  -- proposal for changing the way that the compiler supports array
+  and vector types.
+
 ## Internals
 
 These documents are descriptions of various aspects of
