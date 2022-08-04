@@ -1,5 +1,3 @@
-# SML/NJ Developer Notes
-
 Welcome to the smlnj wiki!  We use this wiki as a developer resource
 (it replaces our developer notes svn repository).  It contains
 development plans (both long-term and for upcoming releases);
