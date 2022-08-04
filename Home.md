@@ -73,3 +73,10 @@ relevant (either because they have been implemented or refer to the
 * [[Calling Conventions]]
   -- documents the different calling conventions used in the old **MLRISC**
   backend.
+
+* [[Notes on using LLVM for code generation in SML/NJ|LLVM-Notes]]
+  -- design notes for replacing **MLRISC** with **LLVM**.  As of Version 2021.1,
+  we now use **LLVM** for final code generation.  There is an
+  [IFL 2020](https://dl.acm.org/doi/10.1145/3462172.3462191) paper that
+  describes the implementation.
+
