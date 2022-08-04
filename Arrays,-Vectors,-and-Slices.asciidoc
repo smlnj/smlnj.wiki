@@ -116,3 +116,8 @@ Once we have a way to create vector and array values from their
 length and data pointers, we can flatten the representation of
 slices to be a four-tuple consisting of the underlying data pointer,
 total sequence length, start index, and slice length.
+
+== See Also
+
+* link:New-Primitives-for-Sequences[New Primitives for Sequences]
+  -- description of the compiler and runtime-system support needed for this scheme.
