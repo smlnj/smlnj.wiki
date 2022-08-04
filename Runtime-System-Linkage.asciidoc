@@ -1,4 +1,4 @@
-= Linkage Between the SML/NJ Runtime System and SML Code
+= Linkage Between the Runtime System and SML Code
 :Date: 2021-02-21
 :stem: latexmath
 :source-highlighter: pygments

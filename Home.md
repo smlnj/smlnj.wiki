@@ -48,6 +48,10 @@ the **SML/NJ** implementation.
 * [[Literals]]
   -- describes the bytecode used to generate a literal table.
 
+* [[Linkage Between the Runtime System and SML Code|Runtime-System-Linkage]]
+  -- describes the mechanisms used to access runtime-system services from
+  **SML** code.
+
 ## Notes
 
 Random notes related to the implementation.  These usually serve as a place
