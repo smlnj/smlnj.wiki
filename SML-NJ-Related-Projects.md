@@ -137,6 +137,9 @@ The following might be potential tasks for new volunteers joining the SML/NJ Fel
     - Does such a thing already exist? (e.g. in MLton or in Shwestrick's
       [smlfmt] (https://github.com/shwestrick/smlfmt])?
     
+19. The SML/NJ Handbook
+
+    - Chapters providing detailed documentation of the implementations of the main components of the compiler, and associated libraries and tools.
 
 DBM, 2023.1.14
 
