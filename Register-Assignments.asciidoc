@@ -8,7 +8,7 @@
 This document consists of a table that describes how the
 C-Machine registers are mapped to hardware resources.
 
-[cols="1,1^,1^,1^,1^,1^,1^,1^",grid=cols,stripes=hover]
+[cols="1,^1,^1,^1,^1,^1,^1,^1",grid=cols,stripes=hover]
 |===
 | CPS Register | AMD64 | Arm64 | PPC | SPARC | x86 | Alpha | HPPA
 
