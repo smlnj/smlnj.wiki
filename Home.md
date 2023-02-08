@@ -57,7 +57,7 @@ the **SML/NJ** implementation.
   **SML** code.
 
 * [[C-Machine Register Assignments|Register-Assignments]]
-  -- describes the mapping from C-Machine registers to hardware resources
+  -- a table that defines the mapping from C-Machine registers to hardware resources
   for the various architectures supported by **SML/NJ** (including machines
   that are no longer supported).
 

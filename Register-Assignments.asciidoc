@@ -8,7 +8,7 @@
 This document consists of a table that describes how the
 C-Machine registers are mapped to hardware resources.
 
-[cols="1,1,1,1,1,1,1,1",grid="cols"]
+[cols="1,1^,1^,1^,1^,1^,1^,1^",grid=cols,stripes=hover]
 |===
 | CPS Register | AMD64 | Arm64 | PPC | SPARC | x86 | Alpha | HPPA
 
@@ -174,7 +174,7 @@ C-Machine registers are mapped to hardware resources.
 | `r17`
 | `r18`
 
-| *misc7
+| *misc7*
 | _na_
 | `x11`
 | `r3`
@@ -183,7 +183,7 @@ C-Machine registers are mapped to hardware resources.
 | `r18`
 | `r19`
 
-| *misc8
+| *misc8*
 | _na_
 | `x12`
 | `r4`
@@ -192,7 +192,7 @@ C-Machine registers are mapped to hardware resources.
 | `r19`
 | `r20`
 
-| *misc9
+| *misc9*
 | _na_
 | `x13`
 | `r5`
@@ -200,4 +200,77 @@ C-Machine registers are mapped to hardware resources.
 | *vreg 6*
 | `r20`
 | `r21`
+
+| *misc10*
+| _na_
+| `x14`
+| `r6`
+| `i6`
+| _na_
+| `r21`
+| `r22`
+
+| *misc11*
+| _na_
+| `x15`
+| `r7`
+| `i7`
+| _na_
+| `r22`
+| `r23`
+
+| *misc12*
+| _na_
+| `x16`
+| `r8`
+| `o3`
+| _na_
+| `r23`
+| `r24`
+
+| *misc13*
+| _na_
+| `x19`
+| `r9`
+| `o4`
+| _na_
+| `r24`
+| `r25`
+
+| *misc14*
+| _na_
+| `x20`
+| `r10`
+| `o5`
+| _na_
+| `r25`
+| `r26`
+
+| *misc15*
+| _na_
+| `x21`
+| `r11`
+| _na_
+| _na_
+| `r27`
+| `r28`
+
+| *misc16*
+| _na_
+| `x22`
+| `r12`
+| _na_
+| _na_
+| _na_
+| `r2`
+
+| *misc17*
+| _na_
+| `x23`
+| `r13`
+| _na_
+| _na_
+| _na_
+| _na_
+
 |===
