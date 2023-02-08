@@ -3,12 +3,10 @@
 :stem: latexmath
 :source-highlighter: pygments
 
-== Introduction
-
 This document consists of a table that describes how the
 C-Machine registers are mapped to hardware resources.
 
-[cols="1,^1,^1,^1,^1,^1,^1,^1",grid=cols,stripes=hover]
+[cols="1,^1,^1,^1,^1,^1,^1,^1",grid=cols,stripes=none]
 |===
 | CPS Register | AMD64 | Arm64 | PPC | SPARC | x86 | Alpha | HPPA
 
@@ -272,5 +270,25 @@ C-Machine registers are mapped to hardware resources.
 | _na_
 | _na_
 | _na_
+
+| | | | | | | |
+
+| *other avail*
+| `rax`
+| `x17`
+| _none_
+| _none_
+| `eax`
+| `r11`
+| _none_
+
+| *other dedicated*
+| `rsp`
+| `x18`, `fp` (`x29`), `sp` (`x31`)
+| `r0`, `r1`, `r2`
+| `g0`, `g5`, `g6`, `g7`, `o2`, `o6`
+| `esp`
+| `r28`, `r29`, `r30`, `r31`
+| `r0`, `r27`, `r29`, `r30`
 
 |===
