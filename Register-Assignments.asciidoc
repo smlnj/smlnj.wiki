@@ -141,7 +141,7 @@ C-Machine registers are mapped to hardware resources.
 | `x7`
 | `r27`
 | `o1`
-| *vreg 0*
+| *vreg 10*
 | `r8`
 | `r15`
 
@@ -150,7 +150,7 @@ C-Machine registers are mapped to hardware resources.
 | `x8`
 | `r29`
 | `l0`
-| *vreg 1*
+| *vreg 11*
 | `r15`
 | `r16`
 
@@ -159,7 +159,7 @@ C-Machine registers are mapped to hardware resources.
 | `x9`
 | `r30`
 | `l1`
-| *vreg 2*
+| *vreg 12*
 | `r16`
 | `r17`
 
@@ -168,7 +168,7 @@ C-Machine registers are mapped to hardware resources.
 | `x10`
 | `r31`
 | `l2`
-| *vreg 3*
+| *vreg 13*
 | `r17`
 | `r18`
 
@@ -177,7 +177,7 @@ C-Machine registers are mapped to hardware resources.
 | `x11`
 | `r3`
 | `l3`
-| *vreg 4*
+| *vreg 14*
 | `r18`
 | `r19`
 
@@ -186,7 +186,7 @@ C-Machine registers are mapped to hardware resources.
 | `x12`
 | `r4`
 | `l4`
-| *vreg 5*
+| *vreg 15*
 | `r19`
 | `r20`
 
@@ -195,7 +195,7 @@ C-Machine registers are mapped to hardware resources.
 | `x13`
 | `r5`
 | `i4`
-| *vreg 6*
+| *vreg 16*
 | `r20`
 | `r21`
 
@@ -273,7 +273,7 @@ C-Machine registers are mapped to hardware resources.
 
 | | | | | | | |
 
-| *other avail*
+| *scratch*
 | `rax`
 | `x17`
 | _none_
@@ -282,13 +282,16 @@ C-Machine registers are mapped to hardware resources.
 | `r11`
 | _none_
 
-| *other dedicated*
-| `rsp`
-| `x18`, `fp` (`x29`), `sp` (`x31`)
-| `r0`, `r1`, `r2`
-| `g0`, `g5`, `g6`, `g7`, `o2`, `o6`
-| `esp`
-| `r28`, `r29`, `r30`, `r31`
-| `r0`, `r27`, `r29`, `r30`
-
 |===
+
+== Notes
+
+--
+* The compiler treats the first three miscregs (*misc0*, *misc1*, *misc2*)
+  as "callee-save" registers
+
+* The *Alpha* and *HPPA* are no longer supported, but are included here for reference.
+
+* The `rbp` register is available on the AMD64 because we use a virtual frame pointer in the
+  code generator.
+--
