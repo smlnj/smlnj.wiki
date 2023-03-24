@@ -138,8 +138,11 @@ or opportunities to "steal" and adapt existing work.
 
   - Does such a thing already exist? (e.g. in MLton or in Sam Westrick's [smlfmt] (https://github.com/shwestrick/smlfmt])?
 
+
+19. Revamping the compiler test suits and testing methodology.
+
     
-19. The SML/NJ Handbook
+20. An SML/NJ Handbook
 
   - Chapters providing detailed documentation of the implementations of the main components of the compiler, the runtime system, and associated tools and libraries.
 
