@@ -141,8 +141,11 @@ or opportunities to "steal" and adapt existing work.
 
 19. Revamping the compiler test suits and testing methodology.
 
+
+20. Recreate the index for "The Definition of Standard ML (Revised)". See https://github.com/SMLFamily/SML-The-Living-Language/issues/1.
     
-20. An SML/NJ Handbook
+
+21. An SML/NJ Handbook
 
   - Chapters providing detailed documentation of the implementations of the main components of the compiler, the runtime system, and associated tools and libraries.
 
