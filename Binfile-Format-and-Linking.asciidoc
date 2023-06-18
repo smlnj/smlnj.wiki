@@ -30,10 +30,10 @@ The structure of a *binfile* is as follows:
 |           0 |    h | File header as described below.
 |           h |    l | pickle of exported lambda-expr. (`l == lambdaSzB`)
 |         l+h |    g | GUID area (`g == guid`)
-|       r+l+h |    p | padding (`p == pad`)
-|     p+r+l+h |    c | code area (`c == codeSzB`)
-|   c+p+r+l+h |    e | pickle of static environment (`e == envSzB`)
-| e+c+p+r+l+h |    - | end of file
+|       g+l+h |    p | padding (`p == pad`)
+|     p+g+l+h |    c | code area (`c == codeSzB`)
+|   c+p+g+l+h |    e | pickle of static environment (`e == envSzB`)
+| e+c+p+g+l+h |    - | end of file
 |====
 
 === Old-style Header Layout
@@ -159,14 +159,14 @@ by a 16-byte *PID*. Thus, the size (`ex`) of the exports `0` or `16` bytes.
 The code area contains two segements.  The first segment is the "data"
 segment -- responsible for creating literal constants on the heap.
 The idea is that code in the data segment will be executed only once at
-link-time. Thus, it can then be garbage-collected immediatly. (In fact,
+link-time. Thus, it can then be garbage-collected immediately. (In fact,
 the data segment does not consist of machine code but of code for an
-internal bytecode engine.)  The second segment is the executable code
-for the module.
+https://github.com/smlnj/smlnj/wiki/Literals[internal bytecode engine].)
+The second segment is the executable code for the module.
 
-In the *binfile*, each code segment is represented by its size s and its
-entry point offset (in bytes -- written as 4-byte big-endian integers)
-followed by s bytes of machine- (or byte-) code. The total length of the
+In the *binfile*, each code segment consists of a size __s__, entry point, and
+code bytes.  The size and entry-point are 32-bit big-endian integers
+followed by __s__ bytes of machine (or byte) code. The total length of the
 code segments (including the bytes spent on representing individual sizes
 and entry points) is codeSzB.  The entrypoint field for the data segment
 is currently ignored (and should be 0).
