@@ -69,9 +69,21 @@ PIDs, where the first one is the static PID and the second is the unused lambda 
 
 === New Header Layout
 
-Starting in version 2021.1, the 16-byte magic string field was replaced by an 8-byte file
-kind (the string `"BinFie "`) followed by 32-bytes of version information.  The other changes
-are that the `lambdaSzB` field (which is always `0`) and the unused lambda PID were removed.
+Starting with version 2021.1, the 16-byte magic string has been replaced with a
+40-byte file identifier and version information.
+--
+  * The first eight bytes is the file kind, which is the string `"BinFile "`.
+  * The next four bytes is a file-format version number that is formed by taking
+    the date of the version as an eight-digit hexidecimal number (__YYYYMMDD__).
+  * The next 12 bytes are a space-padded string that specified the architecture
+    (as previously specified in the magic string).
+  * The last 16 bytes are a space-padded string that specified the **SML/NJ**
+    version number (as previously specified in the magic string).  The format of
+    the version number is a sequence of two or three version numbers separated
+    by periods followed by an optional suffix (__e.g.__, `"2021.1-rc1"`)
+--
+
+The new file layout is as follows:
 
 [cols=">6m,>1m,<30a",options="header"]
 |====
@@ -93,19 +105,8 @@ are that the `lambdaSzB` field (which is always `0`) and the unused lambda PID w
 | ex+i+72 |   cm | CM info (``cm == cmInfoSzB``)
 |====
 
-Starting with version 2021.1, the 16-byte magic string has been replaced with a
-40-byte file identifier and version information.
---
-  * The first eight bytes is the file kind, which is the string `"BinFile "`.
-  * The next four bytes is a file-format version number that is formed by taking
-    the date of the version as an eight-digit hexidecimal number (__YYYYMMDD__).
-  * The next 12 bytes are a space-padded string that specified the architecture
-    (as previously specified in the magic string).
-  * The last 16 bytes are a space-padded string that specified the **SML/NJ**
-    version number (as previously specified in the magic string).  The format of
-    the version number is a sequence of two or three version numbers separated
-    by periods followed by an optional suffix (__e.g.__, `"2021.1-rc1"`)
---
+Also note that for the time being, both the old and new header formats are
+supported.  At some point, the old format will be deprecated.
 
 === Import Tree Format Description
 
