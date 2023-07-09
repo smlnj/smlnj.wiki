@@ -123,7 +123,7 @@ datatype tree = NODE of (int * tree) list
 Leaves in this tree have the form `NODE []`.  Trees are serialized
 in a left-to-right preorder; `NODE l` is represented by the integer
 `n` (where `n` is the length of `l`) followed by `n` serialized
-subcomponents with type `int * node`.   Each subcomponent
+subtrees with type `int * node`.   Each subcomponent
 consists of the integer selector followed by the corresponding
 serialized tree.
 
@@ -152,7 +152,7 @@ void write_ul (unsigned long l, FILE *file)
 === Export PIDs
 
 A *binfile* has zero or one exports.  If present, the export is identified
-by a 16-byte *PID*. Thus, the size (`ex`) of the exports `0` or `16` bytes.
+by a 16-byte *PID*. Thus, the size (`ex`) of the exports is `0` or `16` bytes.
 
 === Code Area Format Description
 
