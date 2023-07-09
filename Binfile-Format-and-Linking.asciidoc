@@ -1,6 +1,6 @@
 :Author: John Reppy
 :Date: 2020-09-10
-:stem: latexmath
+:stem: asciimath
 :source-highlighter: pygments
 
 == Overview
@@ -110,8 +110,12 @@ supported.  At some point, the old format will be deprecated.
 
 === Import Tree Format Description
 
-The import tree area contains a list of `(pid * tree)` pairs.
-The total number of leaves in these trees is `importCnt`.
+The import tree area contains a list of `(pid * tree)` pairs,
+where the total number of leaves in all the trees is `importCnt`.
+For each `(pid * tree)` pair, the pid specifies a module, which is
+represented at runtime as a nested record structure, and the tree
+specifies sub-components of the module.
+
 The pids are stored directly as 16-byte strings.  Trees are
 constructed according to the following datatype:
 
@@ -120,12 +124,23 @@ constructed according to the following datatype:
 datatype tree = NODE of (int * tree) list
 ------------
 
+where leaves have the form `NODE []` and the integers specify
+indices into the record structure that represents the module.
+
+The trees are serialized in a left-to-right preorder traversal.
+tree node stem:[tt"NODE"[(n_1, k_1), ... (n_m, k_m)] is serialized
+as stem:[m n_1 k_1 ... n_m k_m], where stem:[m] and the stem:[n_i]
+are packed integers (see below) and the stem:[k_i] are the serialized
+subtrees.
+
 Leaves in this tree have the form `NODE []`.  Trees are serialized
 in a left-to-right preorder; `NODE l` is represented by the integer
 `n` (where `n` is the length of `l`) followed by `n` serialized
 subtrees with type `int * node`.   Each subcomponent
 consists of the integer selector followed by the corresponding
 serialized tree.
+
+==== Packed Integers
 
 Integer values in the import tree area (lengths and selectors) are
 written in "packed" integer format. In particular, this means that
