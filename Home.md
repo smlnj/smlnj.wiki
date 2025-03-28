@@ -1,4 +1,7 @@
-# Former Home of the SML/NJ Wiki
+# SML/NJ Development Version Wiki
 
-The **SML/NJ** Wiki has moved to
-[`https://github.com/smlnj/.github/wiki`](https://github.com/smlnj/.github/wiki).
+The purpose of this Wiki is to track "TODO" items for upcoming releases of the development version.  For more general information about the  **SML/NJ** project, such as developer notes, see the [**SML/NJ Wiki**](https://github.com/smlnj/.github/wiki).
+
+## Plans for upcoming releases
+
+* [[TODO List for Release 2025.2]]
