@@ -18,7 +18,7 @@ The 2025.2 release is planned for the summer of 2025.  Struck out items have bee
 
 * ~~Updates to ASDLgen tool~~
 
-* Update CFG ASDL specification to include more bit-level operations
+* ~~Update CFG ASDL specification to include more bit-level operations~~
 
 * Switch to putting CFG pickles in the binfiles and generating the code at boot time.  This change should make
   cross-platform porting easier and more robust.  It also eliminates the need for a "developer" build of the
