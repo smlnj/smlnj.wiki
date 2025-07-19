@@ -10,6 +10,8 @@ The 2025.2 release is planned for the summer of 2025.  Struck out items have bee
 
 * ~~[Issue #303](https://github.com/smlnj/smlnj/issues/303): The exception `IO.Io` is not accessible~~
 
+* [Issue #304](https://github.com/smlnj/smlnj/issues/304): ElabCore regression for invalid application patterns
+
 * ~~[Pull #306](https://github.com/smlnj/smlnj/pull/306): Extend inverse power of 5 table for `Real.fromString`~~
 
 * ~~[Pull #311](https://github.com/smlnj/smlnj/pull/311): Fix `heap2exec`~~
