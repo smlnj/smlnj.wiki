@@ -5,3 +5,5 @@ The purpose of this Wiki is to track "TODO" items for upcoming releases of the d
 ## Plans for upcoming releases
 
 * [[TODO List for Release 2025.2]]
+
+* [[TODO List for Release 2025.3]]
