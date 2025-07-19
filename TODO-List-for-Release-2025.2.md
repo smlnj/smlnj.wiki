@@ -2,7 +2,7 @@ The 2025.2 release is planned for the summer of 2025.  Struck out items have bee
 
 ## Issues
 
-* [Issue #292](https://github.com/smlnj/smlnj/issues/292): `SockUtil.recvVec` behaviour does not match documentation
+* ~~[Issue #292](https://github.com/smlnj/smlnj/issues/292): `SockUtil.recvVec` behaviour does not match documentation~~
 
 * ~~[Issue #297](https:://github.com/smlnj/smlnj/issues/297): macOS installer does not initialize CM paths correctly~~
 
@@ -19,7 +19,3 @@ The 2025.2 release is planned for the summer of 2025.  Struck out items have bee
 * ~~Updates to ASDLgen tool~~
 
 * ~~Update CFG ASDL specification to include more bit-level operations~~
-
-## Stretch Goals
-
-* Linux/ARM support (Raspberry Pi)
