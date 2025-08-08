@@ -15,7 +15,10 @@ The 2025.3 release is planned for the late summer / early autumn of 2025.  Struc
 
 * Switch to putting CFG pickles in the binfiles and generating the code at boot time.  This change should make
   cross-platform porting easier and more robust.  It also eliminates the need for a "developer" build of the
-  runtime system that includes multiple LLVM targets.
+  runtime system that includes multiple **LLVM** targets.
+
+* Switch the pickling of skeletons in **CM** to use an **ASDLgen** pickler.  Eventually, we want to switch all of the
+  compiler's pickling infrastructure over to **ASDLgen**, so this change is a first step toward that goal.
 
 ## Stretch Goals
 
