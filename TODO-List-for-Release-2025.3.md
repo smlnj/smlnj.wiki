@@ -1,4 +1,4 @@
-The 2025.3 release is planned for the late summer / early autumn of 2025.  Struck out items have been completed.
+The 2025.3 release is planned for December of 2025.  Struck out items have been completed.
 
 ## Issues
 
