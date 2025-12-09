@@ -17,8 +17,8 @@ The 2025.3 release is planned for the late summer / early autumn of 2025.  Struc
   cross-platform porting easier and more robust.  It also eliminates the need for a "developer" build of the
   runtime system that includes multiple **LLVM** targets.
 
-* Switch the pickling of skeletons in **CM** to use an **ASDLgen** pickler.  Eventually, we want to switch all of the
-  compiler's pickling infrastructure over to **ASDLgen**, so this change is a first step toward that goal.
+* ~~Switch the pickling of skeletons in **CM** to use an **ASDLgen** pickler.  Eventually, we want to switch all of the
+  compiler's pickling infrastructure over to **ASDLgen**, so this change is a first step toward that goal.~~
 
 * Expose new bit-level primops that were introduced in 2025.2 (*e.g.*, population count, count leading zeros, *etc*.).
 
