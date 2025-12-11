@@ -13,10 +13,6 @@ The 2025.3 release is planned for December of 2025.  Struck out items have been 
 * ~~Switch to the [new binfile format](https://github.com/smlnj/.github/wiki/New-Binfile-Format) that treats
   binfiles and archives as generic containers.~~
 
-* Switch to putting CFG pickles in the binfiles and generating the code at boot time.  This change should make
-  cross-platform porting easier and more robust.  It also eliminates the need for a "developer" build of the
-  runtime system that includes multiple **LLVM** targets.
-
 * ~~Switch the pickling of skeletons in **CM** to use an **ASDLgen** pickler.  Eventually, we want to switch all of the
   compiler's pickling infrastructure over to **ASDLgen**, so this change is a first step toward that goal.~~
 
