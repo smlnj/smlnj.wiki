@@ -8,6 +8,6 @@ The 2026.1 release is planned for early 2026.  Struck out items have been comple
   cross-platform porting easier and more robust.  It also eliminates the need for a "developer" build of the
   runtime system that includes multiple **LLVM** targets.
 
-* Switch to **LLVM** 21.1
+* ~~Switch to **LLVM** 21.1~~
 
 ## Stretch Goals
