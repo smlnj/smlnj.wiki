@@ -14,3 +14,6 @@ The 2026.2 release is planned for Spring 2026.  Struck out items have been compl
 
 * Expose new bit-level primops that were introduced in 2025.2 (*e.g.*, population count, count leading zeros, *etc*.).
   We are going to follow the proposal for [*Additional Bitops for WORD Signature*](https://github.com/SMLFamily/BasisLibrary/wiki/2026-001-Additional-Bitops-for-WORD-signature)
+
+* Add `Trilean` (3-valued logic) structure to **SML/NJ Library**
+
