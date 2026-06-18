@@ -1,6 +1,8 @@
-The 2026.3 release is planned for the Summer of 2026.  Struck out items have been completed.
+The 2026.3 release is planned for the end of Summer of 2026.  Struck out items have been completed.
 
 ## Issues
+
+* [Issue #251 (Real literals and `Real.fromString` disagree)](https://github.com/smlnj/smlnj/issues/351)
 
 ## Other Changes
 
