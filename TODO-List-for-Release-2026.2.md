@@ -1,4 +1,4 @@
-The 2026.2 release is planned for Spring 2026.  Struck out items have been completed.
+The 2026.2 release is planned for early Summer 2026.  Struck out items have been completed.
 
 ## Issues and Pull Requests
 
