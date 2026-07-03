@@ -10,7 +10,7 @@ The 2026.2 release is planned for early Summer 2026.  Struck out items have been
 
 * ~~[Pull request #342](https://github.com/smlnj/smlnj/pull/342): Fix relocation issues causing MLton crash~~
 
-* [Pull request #351](https://github.com/smlnj/smlnj/pull/351): Real literals and `Real.fromString` disagree
+* [Issue #351](https://github.com/smlnj/smlnj/pull/351): Real literals and `Real.fromString` disagree
 
 ## Other Changes
 
