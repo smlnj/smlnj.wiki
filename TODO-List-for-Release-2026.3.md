@@ -8,7 +8,7 @@ The 2026.3 release is planned for the end of Summer of 2026.  Struck out items h
 
 * ~~Introduced mixed record support into the compiler and runtime system; this mechanism is used in several
   places:~~
-    - passing extra arguments in `CPSTrans`
+    - ~~passing extra arguments in `CPSTrans`~~
     - ~~representing the literal vector~~
     - ~~closure conversion~~
     - ~~preserving live variables across GC invocations~~
